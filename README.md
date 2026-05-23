@@ -3,7 +3,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=roshan4004&label=Profile%20views&color=0e75b6&style=flat" alt="roshan4004" /> </p>
 
-- 🔭 I’m currently working on **Web Development using Django framework**
+- 🔭 I’m currently working on **various cool things**
 
 - 👨‍💻 All of my projects are available at [https://roshangtm.com.np](https://roshangtm.com.np)
 
