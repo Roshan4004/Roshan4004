@@ -5,13 +5,11 @@
 
 - 🔭 I’m currently working on **Web Development using Django framework**
 
-- 👨‍💻 All of my projects are available at [https://roshan-gautam.netlify.app](https://roshan-gautam.netlify.app)
+- 👨‍💻 All of my projects are available at [https://roshangtm.com.np](https://roshangtm.com.np)
 
-- 💬 Ask me about **Python and Django**
+- 💬 Ask me about **Python, Django, 8085 and 8086 microprocessors**
 
 - 📫 How to reach me **gautamroshan4004@gmail.com**
-
-- ⚡ Fun fact **I don't know why I really used "4004" in my gmail, username and portfolio sub-domain.**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
