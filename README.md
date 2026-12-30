@@ -2,7 +2,7 @@
 
 ![Profile views](https://komarev.com/ghpvc/?username=roshan4004&label=Profile%20views&color=0e75b6&style=flat)
 
-Backend developer. I do backend architecture for web and mobile apps, with some AI integration and automation.
+I do backend architecture for web and mobile apps, with AI integration and automation.
 
 - Working with Python, Django and PostgreSQL since 2022
 - Studying Computer Engineering at Western Regional Campus, IOE
@@ -12,8 +12,12 @@ Backend developer. I do backend architecture for web and mobile apps, with some 
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="skills-dark.svg">
-  <img src="skills-light.svg" width="800" alt="Backend: Python, Django, Django REST, Celery, Redis, PostgreSQL, Xano. Frontend: JavaScript, React, React Native, Tailwind CSS. AI: PyTorch, LangChain, RAG. Infra: Docker, AWS EC2, Nginx">
+  <img src="skills-light.svg" width="800" alt="Languages: Python, JavaScript. Web and mobile: Django, Django REST, React, React Native, Xano, Tailwind CSS. Databases and DevOps: PostgreSQL, Docker, AWS EC2, Nginx. AI and automation: PyTorch, LangChain, RAG, Celery, Redis">
 </picture>
+
+### Portfolio
+
+<a href="https://roshangtm.com.np"><img src="https://roshangtm.com.np/share.jpg" width="600" alt="Preview of my portfolio, roshangtm.com.np"></a>
 
 ### Contact
 
