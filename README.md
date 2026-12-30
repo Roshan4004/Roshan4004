@@ -1,21 +1,20 @@
-<h1 align="center">Hi 👋, I'm Roshan Gautam</h1>
-<h3 align="center">A passionate backend developer</h3>
+# Roshan Gautam
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=roshan4004&label=Profile%20views&color=0e75b6&style=flat" alt="roshan4004" /> </p>
+![Profile views](https://komarev.com/ghpvc/?username=roshan4004&label=Profile%20views&color=0e75b6&style=flat)
 
-- 🔭 I’m currently working on **various cool things**
+Backend developer. I do backend architecture for web and mobile apps, with some AI integration and automation.
 
-- 👨‍💻 All of my projects are available at [https://roshangtm.com.np](https://roshangtm.com.np)
+- Working with Python, Django and PostgreSQL since 2022
+- Studying Computer Engineering at Western Regional Campus, IOE
+- Into football, music, PC builds and running LLMs locally
 
-- 💬 Ask me about **Python, Django, 8085 and 8086 microprocessors**
+### Skills
 
-- 📫 How to reach me **gautamroshan4004@gmail.com**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="skills-dark.svg">
+  <img src="skills-light.svg" width="800" alt="Backend: Python, Django, Django REST, Celery, Redis, PostgreSQL, Xano. Frontend: JavaScript, React, React Native, Tailwind CSS. AI: PyTorch, LangChain, RAG. Infra: Docker, AWS EC2, Nginx">
+</picture>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/roshan-g-b98308246" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="roshan-g-b98308246" height="30" width="40" /></a>
-</p>
+### Contact
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"><a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a><a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a></p>
-
+[Portfolio](https://roshangtm.com.np) · [LinkedIn](https://www.linkedin.com/in/roshan-g-b98308246) · [gautamroshan4004@gmail.com](mailto:gautamroshan4004@gmail.com)
